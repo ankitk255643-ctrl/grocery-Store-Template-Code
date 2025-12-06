@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA</title>
+</head>
+<body>
+    <h1>CA - Internet Programming</h1>
+</body>
+
+<script>
+ // 1. Print numbers 1 to 10 using a for loop
+console.log("Question 1")
+for (let i = 1; i <= 10; i++) {
+    console.log(i);
+}
+
+// 2. Print only even numbers from 1–10 using continue
+console.log("Question 2")
+for (let i = 1; i <= 10; i++) {
+    if (i % 2 !== 0) continue; 
+    console.log(i);
+}
+
+// 3. Use while to print 5 down to 1
+console.log("Question 3")
+let n = 5;
+while (n >= 1) {
+    console.log(n);
+    n--;
+}
+
+// 4. Use do…while to print 1 to 3
+console.log("Question 4")
+let x = 1;
+do {
+    console.log(x);
+    x++;
+} while (x <= 3);
+
+// 5. Use break to stop a loop when number = 7
+console.log("Question 5")
+for (let i = 1; i <= 10; i++) {
+    if (i === 7) break;
+    console.log(i);
+}
+console.log("Loop stopped at 7");
+</script>
+</html>
